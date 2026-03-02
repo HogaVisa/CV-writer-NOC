@@ -1,0 +1,60 @@
+[
+  {
+    "noc": "21232",
+    "title": "Software developers and programmers",
+    "leadStatement": "Software developers and programmers design, write, test and maintain software code.",
+    "mainDuties": [
+      "Write, modify, integrate and test software code",
+      "Maintain existing computer programs by making modifications as required",
+      "Identify and communicate technical problems, processes and solutions",
+      "Prepare reports, manuals and other documentation"
+    ],
+    "employmentRequirements": [
+      "A bachelor's degree in computer science or related discipline is usually required",
+      "Experience as a computer programmer is usually required"
+    ],
+    "examples": ["Application programmer", "Software developer"],
+    "teer": 1,
+    "hierarchy": {
+      "broad": "Natural and applied sciences and related occupations",
+      "major": "Professional occupations in natural and applied sciences",
+      "subMajor": "Professional occupations in software and IT",
+      "minor": "Software and computer occupations"
+    },
+    "source": {
+      "datasetName": "NOC 2021 Version 1.0",
+      "version": "1.0",
+      "fetchedAt": "2024-01-01T00:00:00.000Z",
+      "url": "seed"
+    }
+  },
+  {
+    "noc": "10011",
+    "title": "Human resources managers",
+    "leadStatement": "Human resources managers plan, organize and direct human resources departments.",
+    "mainDuties": [
+      "Plan, organize, direct, control and evaluate HR operations",
+      "Coordinate internal and external training and recruitment activities",
+      "Administer collective agreements and compensation programs",
+      "Advise management on labour and employee relations"
+    ],
+    "employmentRequirements": [
+      "A university degree in a related field or CHRP designation may be required",
+      "Several years of experience in a personnel occupation"
+    ],
+    "examples": ["Human resources manager", "Labour relations manager"],
+    "teer": 0,
+    "hierarchy": {
+      "broad": "Business, finance and administration occupations",
+      "major": "Middle management occupations",
+      "subMajor": "Administrative services managers",
+      "minor": "Human resources managers"
+    },
+    "source": {
+      "datasetName": "NOC 2021 Version 1.0",
+      "version": "1.0",
+      "fetchedAt": "2024-01-01T00:00:00.000Z",
+      "url": "seed"
+    }
+  }
+]
